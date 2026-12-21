@@ -1,0 +1,3380 @@
+{
+ "plugins": {
+  "42crunch-api-security-testing": [
+   5,
+   0,
+   0
+  ],
+  "academy-guide": [
+   1,
+   0,
+   0
+  ],
+  "activecampaign": [
+   11,
+   2,
+   1
+  ],
+  "adobe-for-creativity": [
+   15,
+   0,
+   1
+  ],
+  "adspirer-ads-agent": [
+   20,
+   1,
+   1
+  ],
+  "agent-sdk-dev": [
+   1,
+   2,
+   0
+  ],
+  "agentforce-adlc": [
+   7,
+   4,
+   0
+  ],
+  "ai-firstify": [
+   1,
+   0,
+   0
+  ],
+  "ai-plugins": [
+   1,
+   11,
+   0
+  ],
+  "aikido": [
+   4,
+   0,
+   0
+  ],
+  "airtable": [
+   8,
+   0,
+   1
+  ],
+  "airwallex-agentos": [
+   5,
+   0,
+   2
+  ],
+  "aiven": [
+   1,
+   0,
+   1
+  ],
+  "alloydb": [
+   0,
+   0,
+   0
+  ],
+  "alloydb-omni": [
+   2,
+   0,
+   0
+  ],
+  "altimate-code": [
+   3,
+   0,
+   0
+  ],
+  "amazon-location-service": [
+   1,
+   0,
+   0
+  ],
+  "amazon-selling-partner": [
+   14,
+   0,
+   1
+  ],
+  "amd-skills": [
+   5,
+   0,
+   0
+  ],
+  "amplitude": [
+   37,
+   0,
+   1
+  ],
+  "apollo": [
+   5,
+   0,
+   1
+  ],
+  "apollo-skills": [
+   14,
+   0,
+   1
+  ],
+  "appwrite": [
+   13,
+   0,
+   1
+  ],
+  "asana": [
+   1,
+   0,
+   0
+  ],
+  "astronomer-data-agents": [
+   34,
+   0,
+   0
+  ],
+  "atlan": [
+   1,
+   0,
+   1
+  ],
+  "atlassian": [
+   6,
+   0,
+   1
+  ],
+  "atlassian-twg-cli": [
+   1,
+   0,
+   0
+  ],
+  "atomic-agents": [
+   7,
+   2,
+   0
+  ],
+  "auth0": [
+   1,
+   0,
+   0
+  ],
+  "aws-agents": [
+   8,
+   0,
+   1
+  ],
+  "aws-agents-for-devsecops": [
+   19,
+   0,
+   1
+  ],
+  "aws-amplify": [
+   1,
+   0,
+   0
+  ],
+  "aws-core": [
+   29,
+   0,
+   0
+  ],
+  "aws-data-analytics": [
+   13,
+   0,
+   0
+  ],
+  "aws-serverless": [
+   7,
+   0,
+   0
+  ],
+  "aws-startup-advisor": [
+   0,
+   0,
+   0
+  ],
+  "aws-transform": [
+   1,
+   0,
+   0
+  ],
+  "azure": [
+   28,
+   0,
+   0
+  ],
+  "azure-cosmos-db-assistant": [
+   4,
+   1,
+   0
+  ],
+  "azure-sql-developer": [
+   17,
+   0,
+   0
+  ],
+  "b12-claude-plugin": [
+   2,
+   0,
+   0
+  ],
+  "base44": [
+   5,
+   0,
+   0
+  ],
+  "bigdata-com": [
+   27,
+   0,
+   1
+  ],
+  "bigquery-data-analytics": [
+   2,
+   0,
+   1
+  ],
+  "bio-research": [
+   6,
+   0,
+   10
+  ],
+  "blackrock-advisor-center-plugin": [
+   7,
+   0,
+   1
+  ],
+  "boltz": [
+   8,
+   0,
+   0
+  ],
+  "box": [
+   5,
+   0,
+   0
+  ],
+  "brand-voice": [
+   5,
+   5,
+   6
+  ],
+  "brightdata-plugin": [
+   21,
+   0,
+   0
+  ],
+  "browser-use": [
+   0,
+   0,
+   0
+  ],
+  "build-with-wordpress": [
+   4,
+   0,
+   0
+  ],
+  "buildkite": [
+   7,
+   0,
+   0
+  ],
+  "canva": [
+   6,
+   0,
+   1
+  ],
+  "carbone-skill": [
+   1,
+   0,
+   0
+  ],
+  "carta-cap-table": [
+   21,
+   0,
+   0
+  ],
+  "carta-crm": [
+   26,
+   0,
+   0
+  ],
+  "carta-investors": [
+   22,
+   0,
+   0
+  ],
+  "catalyst-by-zoho": [
+   17,
+   0,
+   1
+  ],
+  "cds-mcp": [
+   0,
+   0,
+   0
+  ],
+  "champion-kit": [
+   7,
+   1,
+   0
+  ],
+  "chrome-devtools-mcp": [
+   7,
+   0,
+   0
+  ],
+  "chronograph-gp": [
+   5,
+   6,
+   0
+  ],
+  "chronograph-lp": [
+   4,
+   5,
+   0
+  ],
+  "circle-skills": [
+   18,
+   0,
+   1
+  ],
+  "circleback": [
+   0,
+   0,
+   1
+  ],
+  "ckeditor": [
+   1,
+   0,
+   0
+  ],
+  "clangd-lsp": [
+   0,
+   0,
+   0
+  ],
+  "claude-api": [
+   1,
+   0,
+   0
+  ],
+  "claude-code-setup": [
+   1,
+   0,
+   0
+  ],
+  "claude-for-financial-advisors": [
+   8,
+   6,
+   35
+  ],
+  "claude-md-management": [
+   2,
+   0,
+   0
+  ],
+  "claude-security": [
+   6,
+   17,
+   0
+  ],
+  "clay": [
+   31,
+   0,
+   0
+  ],
+  "clickhouse": [
+   2,
+   0,
+   1
+  ],
+  "clickhouse-best-practices": [
+   11,
+   0,
+   0
+  ],
+  "cloud-sql-mysql": [
+   0,
+   0,
+   0
+  ],
+  "cloud-sql-postgresql": [
+   0,
+   0,
+   0
+  ],
+  "cloud-sql-sqlserver": [
+   0,
+   0,
+   0
+  ],
+  "cloudflare": [
+   22,
+   0,
+   1
+  ],
+  "cloudinary": [
+   3,
+   0,
+   0
+  ],
+  "cockroachdb": [
+   34,
+   3,
+   2
+  ],
+  "code-modernization": [
+   13,
+   8,
+   0
+  ],
+  "code-review": [
+   1,
+   0,
+   0
+  ],
+  "code-simplifier": [
+   0,
+   1,
+   0
+  ],
+  "coderabbit": [
+   4,
+   2,
+   1
+  ],
+  "codspeed": [
+   2,
+   0,
+   1
+  ],
+  "commit-commands": [
+   3,
+   0,
+   0
+  ],
+  "common-room": [
+   12,
+   0,
+   1
+  ],
+  "confidence": [
+   23,
+   0,
+   2
+  ],
+  "context7": [
+   0,
+   0,
+   1
+  ],
+  "cowork-plugin-management": [
+   2,
+   0,
+   0
+  ],
+  "crowdsec": [
+   2,
+   0,
+   0
+  ],
+  "crowdstrike-falcon-foundry": [
+   14,
+   0,
+   0
+  ],
+  "crowdstrike-falcon-fusion": [
+   7,
+   0,
+   0
+  ],
+  "csharp-lsp": [
+   0,
+   0,
+   0
+  ],
+  "customer-support": [
+   5,
+   0,
+   6
+  ],
+  "cwc-makers": [
+   3,
+   0,
+   0
+  ],
+  "daloopa": [
+   21,
+   0,
+   2
+  ],
+  "dash0": [
+   3,
+   0,
+   0
+  ],
+  "data": [
+   34,
+   0,
+   0
+  ],
+  "data-agent-kit": [
+   37,
+   0,
+   0
+  ],
+  "data-engineering": [
+   34,
+   0,
+   0
+  ],
+  "databases-on-aws": [
+   1,
+   0,
+   1
+  ],
+  "databricks": [
+   36,
+   0,
+   0
+  ],
+  "datadog": [
+   6,
+   0,
+   0
+  ],
+  "datahub-skills": [
+   20,
+   4,
+   0
+  ],
+  "dataproc": [
+   0,
+   0,
+   0
+  ],
+  "datarobot-agent-skills": [
+   16,
+   0,
+   0
+  ],
+  "dataverse": [
+   9,
+   0,
+   0
+  ],
+  "deepeval": [
+   3,
+   0,
+   0
+  ],
+  "deploy-on-aws": [
+   3,
+   0,
+   1
+  ],
+  "design": [
+   7,
+   0,
+   7
+  ],
+  "desktop-commander": [
+   6,
+   0,
+   0
+  ],
+  "discernment-nudge": [
+   1,
+   0,
+   0
+  ],
+  "discord": [
+   2,
+   0,
+   0
+  ],
+  "document-skills": [
+   4,
+   0,
+   0
+  ],
+  "dominodatalab": [
+   30,
+   3,
+   0
+  ],
+  "dropbox": [
+   6,
+   0,
+   1
+  ],
+  "duckdb-skills": [
+   9,
+   0,
+   0
+  ],
+  "duende-skills": [
+   24,
+   2,
+   0
+  ],
+  "dynatrace": [
+   34,
+   0,
+   1
+  ],
+  "engineering": [
+   10,
+   0,
+   8
+  ],
+  "enterprise-search": [
+   5,
+   0,
+   5
+  ],
+  "exa": [
+   2,
+   0,
+   1
+  ],
+  "example-skills": [
+   12,
+   0,
+   0
+  ],
+  "explanatory-output-style": [
+   0,
+   0,
+   0
+  ],
+  "expo": [
+   24,
+   0,
+   1
+  ],
+  "fakechat": [
+   0,
+   0,
+   0
+  ],
+  "fastly-agent-toolkit": [
+   10,
+   0,
+   0
+  ],
+  "feature-dev": [
+   1,
+   3,
+   0
+  ],
+  "fiftyone": [
+   20,
+   0,
+   0
+  ],
+  "figma": [
+   17,
+   0,
+   1
+  ],
+  "finance": [
+   8,
+   0,
+   2
+  ],
+  "firebase": [
+   0,
+   0,
+   0
+  ],
+  "firecrawl": [
+   3,
+   0,
+   1
+  ],
+  "firestore-native": [
+   0,
+   0,
+   0
+  ],
+  "forge-skills": [
+   6,
+   0,
+   2
+  ],
+  "frontend-design": [
+   1,
+   0,
+   0
+  ],
+  "fullstory": [
+   5,
+   1,
+   1
+  ],
+  "gc-ai": [
+   3,
+   1,
+   1
+  ],
+  "github": [
+   0,
+   0,
+   1
+  ],
+  "gitkraken": [
+   0,
+   0,
+   0
+  ],
+  "gitlab": [
+   0,
+   0,
+   1
+  ],
+  "google-cloud-storage": [
+   5,
+   0,
+   0
+  ],
+  "gopls-lsp": [
+   0,
+   0,
+   0
+  ],
+  "govtribe": [
+   8,
+   0,
+   1
+  ],
+  "grafana-assistant": [
+   1,
+   0,
+   0
+  ],
+  "grafana-cloud-mcp": [
+   1,
+   0,
+   1
+  ],
+  "grafana-mcp": [
+   1,
+   0,
+   0
+  ],
+  "grasp": [
+   6,
+   0,
+   1
+  ],
+  "greptile": [
+   2,
+   0,
+   1
+  ],
+  "growthbook": [
+   4,
+   0,
+   0
+  ],
+  "honeycomb": [
+   12,
+   2,
+   1
+  ],
+  "hookify": [
+   5,
+   1,
+   0
+  ],
+  "hostinger": [
+   7,
+   0,
+   1
+  ],
+  "hubspot-sales": [
+   9,
+   2,
+   1
+  ],
+  "huggingface-skills": [
+   25,
+   0,
+   1
+  ],
+  "human-resources": [
+   9,
+   0,
+   3
+  ],
+  "hunter": [
+   13,
+   0,
+   1
+  ],
+  "hyperframes": [
+   21,
+   0,
+   0
+  ],
+  "idmp-plugin": [
+   23,
+   0,
+   0
+  ],
+  "imessage": [
+   2,
+   0,
+   0
+  ],
+  "incident-io": [
+   11,
+   0,
+   1
+  ],
+  "informatica-for-claude-platform": [
+   1,
+   0,
+   0
+  ],
+  "intercom": [
+   4,
+   0,
+   1
+  ],
+  "intuit-quickbooks": [
+   10,
+   0,
+   0
+  ],
+  "jdtls-lsp": [
+   0,
+   0,
+   0
+  ],
+  "jfrog": [
+   7,
+   0,
+   1
+  ],
+  "knowledge-catalog": [
+   0,
+   0,
+   0
+  ],
+  "kotlin-lsp": [
+   0,
+   0,
+   0
+  ],
+  "langfuse": [
+   2,
+   0,
+   0
+  ],
+  "langfuse-observability": [
+   0,
+   0,
+   0
+  ],
+  "laravel-boost": [
+   0,
+   0,
+   0
+  ],
+  "leadfeeder": [
+   6,
+   0,
+   1
+  ],
+  "learn-with-coursera": [
+   1,
+   0,
+   0
+  ],
+  "learning-output-style": [
+   0,
+   0,
+   0
+  ],
+  "legal": [
+   9,
+   0,
+   5
+  ],
+  "legalzoom": [
+   2,
+   0,
+   1
+  ],
+  "linear": [
+   0,
+   0,
+   1
+  ],
+  "linq-alpha": [
+   3,
+   0,
+   1
+  ],
+  "liquid-lsp": [
+   0,
+   0,
+   0
+  ],
+  "liquid-skills": [
+   3,
+   0,
+   0
+  ],
+  "logfire": [
+   10,
+   0,
+   1
+  ],
+  "logrocket": [
+   1,
+   0,
+   1
+  ],
+  "looker": [
+   0,
+   0,
+   0
+  ],
+  "lovable": [
+   3,
+   0,
+   1
+  ],
+  "lseg": [
+   16,
+   0,
+   1
+  ],
+  "lua-lsp": [
+   0,
+   0,
+   0
+  ],
+  "lumen": [
+   2,
+   0,
+   0
+  ],
+  "lusha": [
+   6,
+   0,
+   1
+  ],
+  "mapbox": [
+   20,
+   0,
+   3
+  ],
+  "marketing": [
+   8,
+   0,
+   11
+  ],
+  "math-olympiad": [
+   1,
+   0,
+   0
+  ],
+  "math-proof": [
+   2,
+   3,
+   0
+  ],
+  "mattpocock-skills": [
+   27,
+   0,
+   0
+  ],
+  "maven-bio": [
+   16,
+   1,
+   1
+  ],
+  "mcp-apps": [
+   4,
+   0,
+   0
+  ],
+  "mcp-server-dev": [
+   3,
+   0,
+   0
+  ],
+  "mcp-tunnels": [
+   1,
+   0,
+   0
+  ],
+  "mercadopago": [
+   6,
+   1,
+   1
+  ],
+  "mergify": [
+   6,
+   0,
+   0
+  ],
+  "microsoft-docs": [
+   3,
+   0,
+   1
+  ],
+  "migration-to-aws": [
+   5,
+   7,
+   2
+  ],
+  "mintlify": [
+   1,
+   0,
+   2
+  ],
+  "miro": [
+   3,
+   0,
+   1
+  ],
+  "mlflow": [
+   13,
+   0,
+   0
+  ],
+  "modern-web-guidance": [
+   2,
+   0,
+   0
+  ],
+  "monday-com": [
+   5,
+   0,
+   1
+  ],
+  "monday-crm": [
+   10,
+   0,
+   1
+  ],
+  "mongodb": [
+   8,
+   0,
+   0
+  ],
+  "mongodb-atlas": [
+   7,
+   0,
+   1
+  ],
+  "neon": [
+   7,
+   0,
+   1
+  ],
+  "netlify-skills": [
+   15,
+   0,
+   1
+  ],
+  "netsuite-ai-companion": [
+   1,
+   0,
+   0
+  ],
+  "netsuite-finance-analyst": [
+   1,
+   0,
+   0
+  ],
+  "netsuite-suitecloud": [
+   8,
+   0,
+   0
+  ],
+  "newrelic": [
+   3,
+   0,
+   1
+  ],
+  "nightvision": [
+   5,
+   0,
+   0
+  ],
+  "nimble": [
+   16,
+   2,
+   1
+  ],
+  "noibu": [
+   8,
+   0,
+   0
+  ],
+  "notion": [
+   10,
+   0,
+   1
+  ],
+  "nvidia-skills": [
+   1,
+   0,
+   0
+  ],
+  "operations": [
+   9,
+   0,
+   4
+  ],
+  "oracle-ai-data-platform-workbench-databricks-migrator": [
+   14,
+   2,
+   0
+  ],
+  "oracle-ai-data-platform-workbench-engineer-agent": [
+   37,
+   0,
+   0
+  ],
+  "oracle-ai-data-platform-workbench-spark-connectors": [
+   28,
+   0,
+   0
+  ],
+  "oracledb": [
+   0,
+   0,
+   0
+  ],
+  "outputai": [
+   51,
+   5,
+   0
+  ],
+  "pagerduty": [
+   2,
+   0,
+   1
+  ],
+  "paypal": [
+   7,
+   0,
+   1
+  ],
+  "pdf-viewer": [
+   5,
+   0,
+   0
+  ],
+  "pendo-analytics": [
+   6,
+   0,
+   2
+  ],
+  "pendo-guides": [
+   1,
+   0,
+   1
+  ],
+  "pendo-orchestrate": [
+   1,
+   0,
+   1
+  ],
+  "php-lsp": [
+   0,
+   0,
+   0
+  ],
+  "pigment": [
+   37,
+   0,
+   1
+  ],
+  "pinecone": [
+   10,
+   0,
+   0
+  ],
+  "pixeltable": [
+   3,
+   2,
+   0
+  ],
+  "planetscale": [
+   19,
+   0,
+   1
+  ],
+  "playground": [
+   1,
+   0,
+   0
+  ],
+  "playwright": [
+   0,
+   0,
+   0
+  ],
+  "plugin-dev": [
+   8,
+   3,
+   0
+  ],
+  "posthog": [
+   164,
+   1,
+   1
+  ],
+  "postiz": [
+   1,
+   0,
+   0
+  ],
+  "postman": [
+   20,
+   0,
+   0
+  ],
+  "pr-review-toolkit": [
+   1,
+   6,
+   0
+  ],
+  "preset-cli-skills": [
+   2,
+   0,
+   0
+  ],
+  "prisma": [
+   0,
+   0,
+   1
+  ],
+  "product-management": [
+   9,
+   0,
+   14
+  ],
+  "product-tracking-skills": [
+   7,
+   1,
+   0
+  ],
+  "productivity": [
+   4,
+   0,
+   7
+  ],
+  "project-artifact": [
+   1,
+   0,
+   0
+  ],
+  "pydantic-ai": [
+   9,
+   0,
+   0
+  ],
+  "pyright-lsp": [
+   0,
+   0,
+   0
+  ],
+  "qdrant-skills": [
+   13,
+   0,
+   0
+  ],
+  "qodo": [
+   5,
+   0,
+   0
+  ],
+  "qodo-standards": [
+   2,
+   0,
+   0
+  ],
+  "qt-development-skills": [
+   13,
+   0,
+   1
+  ],
+  "quarkus-agent": [
+   0,
+   0,
+   0
+  ],
+  "railway": [
+   1,
+   0,
+   1
+  ],
+  "ralph-loop": [
+   3,
+   0,
+   0
+  ],
+  "rc": [
+   24,
+   0,
+   1
+  ],
+  "receipts": [
+   1,
+   0,
+   0
+  ],
+  "redis-development": [
+   8,
+   0,
+   0
+  ],
+  "remember": [
+   2,
+   0,
+   0
+  ],
+  "render": [
+   23,
+   1,
+   1
+  ],
+  "resend": [
+   5,
+   0,
+   1
+  ],
+  "revenuecat": [
+   24,
+   0,
+   1
+  ],
+  "rill": [
+   10,
+   0,
+   1
+  ],
+  "rootly": [
+   18,
+   3,
+   1
+  ],
+  "ruby-lsp": [
+   0,
+   0,
+   0
+  ],
+  "runway-api": [
+   7,
+   0,
+   1
+  ],
+  "rust-analyzer-lsp": [
+   0,
+   0,
+   0
+  ],
+  "sagemaker-ai": [
+   19,
+   0,
+   0
+  ],
+  "sales": [
+   36,
+   0,
+   20
+  ],
+  "salesforce-development": [
+   0,
+   0,
+   0
+  ],
+  "sanity": [
+   12,
+   0,
+   1
+  ],
+  "sanity-plugin": [
+   12,
+   0,
+   1
+  ],
+  "sap-cds-mcp": [
+   0,
+   0,
+   0
+  ],
+  "sap-hana-cli": [
+   0,
+   0,
+   0
+  ],
+  "sap-mdk-server": [
+   0,
+   0,
+   0
+  ],
+  "sap-ux-fiori-tools": [
+   7,
+   0,
+   0
+  ],
+  "save-to-spotify": [
+   2,
+   0,
+   0
+  ],
+  "scandit-sdk": [
+   86,
+   0,
+   0
+  ],
+  "searchfit-seo": [
+   17,
+   1,
+   0
+  ],
+  "security-guidance": [
+   0,
+   0,
+   0
+  ],
+  "semgrep": [
+   3,
+   0,
+   0
+  ],
+  "sentry": [
+   8,
+   0,
+   1
+  ],
+  "sentry-cli": [
+   1,
+   0,
+   0
+  ],
+  "serena": [
+   0,
+   0,
+   0
+  ],
+  "servicenow-sdk": [
+   1,
+   0,
+   0
+  ],
+  "session-report": [
+   1,
+   0,
+   0
+  ],
+  "setup-agent-analytics": [
+   1,
+   0,
+   0
+  ],
+  "setup-mcp-agent-analytics": [
+   1,
+   0,
+   0
+  ],
+  "shippo": [
+   9,
+   0,
+   1
+  ],
+  "shopify-ai-toolkit": [
+   2,
+   0,
+   0
+  ],
+  "signoz": [
+   13,
+   0,
+   0
+  ],
+  "skill-creator": [
+   1,
+   0,
+   0
+  ],
+  "slack": [
+   14,
+   0,
+   1
+  ],
+  "slack-by-salesforce": [
+   7,
+   0,
+   1
+  ],
+  "small-business": [
+   44,
+   0,
+   35
+  ],
+  "snowflake-cortex-code": [
+   3,
+   0,
+   0
+  ],
+  "sonarqube": [
+   10,
+   1,
+   0
+  ],
+  "sonatype-guide": [
+   1,
+   0,
+   1
+  ],
+  "sourcegraph": [
+   1,
+   0,
+   1
+  ],
+  "sp-global": [
+   3,
+   0,
+   1
+  ],
+  "spanner": [
+   0,
+   0,
+   0
+  ],
+  "spotify-ads-api": [
+   19,
+   1,
+   0
+  ],
+  "stackhawk-api": [
+   1,
+   0,
+   0
+  ],
+  "stackhawk-hawkscan": [
+   1,
+   0,
+   0
+  ],
+  "streaming-skills-plugin": [
+   11,
+   0,
+   0
+  ],
+  "stripe": [
+   12,
+   1,
+   1
+  ],
+  "sumup": [
+   0,
+   0,
+   0
+  ],
+  "supabase": [
+   2,
+   0,
+   1
+  ],
+  "superdesign": [
+   1,
+   0,
+   0
+  ],
+  "superpowers": [
+   15,
+   0,
+   0
+  ],
+  "swift-lsp": [
+   0,
+   0,
+   0
+  ],
+  "synthflow": [
+   2,
+   0,
+   2
+  ],
+  "tavily": [
+   8,
+   0,
+   0
+  ],
+  "teamcity-cli": [
+   2,
+   0,
+   0
+  ],
+  "telegram": [
+   2,
+   0,
+   0
+  ],
+  "terraform": [
+   0,
+   0,
+   0
+  ],
+  "theme-examples": [
+   0,
+   0,
+   0
+  ],
+  "tinyfish": [
+   6,
+   0,
+   1
+  ],
+  "togetherai-skills": [
+   14,
+   0,
+   0
+  ],
+  "twilio-developer-kit": [
+   57,
+   0,
+   1
+  ],
+  "typescript-lsp": [
+   0,
+   0,
+   0
+  ],
+  "ui-theme-designer": [
+   2,
+   0,
+   0
+  ],
+  "ui5": [
+   8,
+   0,
+   0
+  ],
+  "ui5-modernization": [
+   19,
+   0,
+   0
+  ],
+  "ui5-typescript-conversion": [
+   1,
+   0,
+   0
+  ],
+  "unity": [
+   33,
+   0,
+   0
+  ],
+  "unreal-engine-skills-for-claude-code": [
+   3,
+   0,
+   0
+  ],
+  "unstructured-foundation": [
+   5,
+   0,
+   1
+  ],
+  "valtown": [
+   11,
+   0,
+   1
+  ],
+  "vanguard-advisor-tools": [
+   1,
+   0,
+   1
+  ],
+  "vanta": [
+   3,
+   0,
+   3
+  ],
+  "vanta-mcp-plugin": [
+   3,
+   0,
+   3
+  ],
+  "vercel": [
+   44,
+   3,
+   1
+  ],
+  "vibe-prospecting": [
+   2,
+   0,
+   0
+  ],
+  "vsql-extension-builder": [
+   2,
+   0,
+   0
+  ],
+  "windsor-ai": [
+   4,
+   1,
+   1
+  ],
+  "wingspan": [
+   8,
+   0,
+   1
+  ],
+  "wix": [
+   0,
+   0,
+   0
+  ],
+  "workos": [
+   2,
+   0,
+   0
+  ],
+  "youdotcom-agent-skills": [
+   5,
+   0,
+   3
+  ],
+  "zapier": [
+   4,
+   1,
+   1
+  ],
+  "zilliz": [
+   22,
+   0,
+   0
+  ],
+  "zocks-advisor": [
+   7,
+   0,
+   1
+  ],
+  "zoom-plugin": [
+   33,
+   0,
+   7
+  ],
+  "zoominfo": [
+   35,
+   0,
+   1
+  ],
+  "zscaler": [
+   20,
+   0,
+   0
+  ],
+  "zyte-web-data": [
+   5,
+   0,
+   0
+  ]
+ },
+ "connectors": [
+  {
+   "name": "addepar",
+   "title": "Addepar",
+   "by": "addepar.com",
+   "description": "",
+   "url": "https://mcp.addepar.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "adobe-for-creativity",
+   "title": "Adobe For Creativity",
+   "by": "Adobe",
+   "description": "Harness Adobe's creative AI-powered tools to edit images, automate design workflows, and bring creative visions to life — from background removal to vectorization and professional retouching.",
+   "url": "https://adobe-creativity.adobe.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "ads-mcp",
+   "title": "Atlassian Ads",
+   "by": "atlassian.com",
+   "description": "",
+   "url": "https://mcp.atlassian.com/v1/ads/public/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "adspirer-ads-agent",
+   "title": "Adspirer",
+   "by": "adspirer.com",
+   "description": "Cross-platform ad management for Google Ads, Meta Ads, TikTok Ads, and LinkedIn Ads. 91 tools for keyword research, campaign creation, performance analysis, and budget optimization.",
+   "url": "https://mcp.adspirer.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "ahrefs",
+   "title": "Ahrefs",
+   "by": "ahrefs.com",
+   "description": "",
+   "url": "https://api.ahrefs.com/mcp/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "airtable",
+   "title": "Airtable",
+   "by": "Airtable",
+   "description": "Airtable is the database and operations layer for your agents — whether running product, marketing, sales, ops, HR, or a custom business app. It combines structured data with multiplayer visual surfaces (grid, kanban, calendar, gallery, timeline) humans and agents share — plus sync integrations to J",
+   "url": "https://mcp.airtable.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "airwallex-agentos",
+   "title": "Airwallex",
+   "by": "Airwallex",
+   "description": "Bring Airwallex's global financial infrastructure to Claude. Orchestrate actions across your account in plain language, e.g., set up invoices from a PO, onboard suppliers from invoices, and check current cash position across currencies. AgentOS bundles pre-built finance Skills with MCP servers. A pu",
+   "url": "https://mcp.airwallex.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "aiven",
+   "title": "Aiven",
+   "by": "Aiven",
+   "description": "Easily deploy managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free tier available, up and running in minutes.",
+   "url": "https://mcp.aiven.live/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "amazon-selling-partner",
+   "title": "Amazon Selling Partner",
+   "by": "Amazon",
+   "description": "Connect your Amazon Seller Central account to Claude. Ask about sales, inventory, and listing performance and get recommendations grounded in your own data, then review and approve every listing, inventory or FBA action before it runs. Bundles the Amazon Selling Partner MCP server (Seller Central OA",
+   "url": "https://sellingpartner-ai.amazon.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "amplitude",
+   "title": "Amplitude",
+   "by": "amplitude.com",
+   "description": "Use Amplitude as an expert analyst — instrument Amplitude, discover product opportunities, analyze charts, create dashboards, manage experiments, and understand users and accounts.",
+   "url": "https://mcp.amplitude.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "amplitude-eu",
+   "title": "Amplitude (EU)",
+   "by": "amplitude.com",
+   "description": "",
+   "url": "https://mcp.eu.amplitude.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "apollo",
+   "title": "Apollo (apollo io)",
+   "by": "Apollo.io",
+   "description": "Prospect, enrich leads, load outreach sequences, and query sales analytics with Apollo.io — one-click MCP server integration for Claude Code and Cowork.",
+   "url": "https://mcp.apollo.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "apollo-skills",
+   "title": "Apollo (apollographql com)",
+   "by": "Apollo GraphQL",
+   "description": "Apollo GraphQL agent skills for Claude Code — Apollo Client, Server, Federation, Connectors, Router, Rover CLI, iOS, Kotlin, and the Apollo MCP server. Covers schema design, query optimization, and GraphQL best practices.",
+   "url": "https://mcp.apollographql.com",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "appwrite",
+   "title": "Appwrite",
+   "by": "Appwrite",
+   "description": "Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands.",
+   "url": "https://mcp.appwrite.io",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "asana",
+   "title": "Asana",
+   "by": "asana.com",
+   "description": "",
+   "url": "https://mcp.asana.com/v2/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "atlan",
+   "title": "Atlan",
+   "by": "atlan.com",
+   "description": "Atlan data catalog plugin for Claude Code. Search, explore, govern, and manage your data assets through natural language. Powered by the Atlan MCP server with semantic search, lineage traversal, glossary management, data quality rules, and more.",
+   "url": "https://mcp.atlan.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "atlassian",
+   "title": "Atlassian (v1)",
+   "by": "atlassian.com",
+   "description": "",
+   "url": "https://mcp.atlassian.com/v1/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "atlassian",
+   "title": "Atlassian (v2)",
+   "by": "atlassian.com",
+   "description": "Connect to Atlassian products including Jira and Confluence. Search and create issues, access documentation, manage sprints, and integrate your development workflow with Atlassian's collaboration tools.",
+   "url": "https://mcp.atlassian.com/v2/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "aws-agents",
+   "title": "AWS Agents",
+   "by": "Amazon Web Services",
+   "description": "Build, deploy, and operate AI agents on AWS. Skills for scaffolding agents with Amazon Bedrock AgentCore, connecting tools, memory, policies, evaluation, debugging, and production hardening.",
+   "url": "https://knowledge-mcp.global.api.aws",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "bigdata-com",
+   "title": "Bigdata.com",
+   "by": "RavenPack",
+   "description": "Official Bigdata.com plugin providing financial research, analytics, and intelligence tools powered by Bigdata MCP.",
+   "url": "https://mcp.bigdata.com",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "bigquery-data-analytics",
+   "title": "BigQuery Data Analytics",
+   "by": "Google LLC",
+   "description": "Connect, query, and generate data insights for BigQuery datasets and data.",
+   "url": "https://bigquery.googleapis.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "biorender",
+   "title": "BioRender",
+   "by": "biorender.com",
+   "description": "",
+   "url": "https://mcp.services.biorender.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "black-diamond",
+   "title": "Black Diamond",
+   "by": "bdreporting.com",
+   "description": "",
+   "url": "https://bd3.bdreporting.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "blackrock-advisor-center-plugin",
+   "title": "BlackRock Advisor Center",
+   "by": "BlackRock Advisor Center",
+   "description": "BlackRock Advisor Center 360° skills for financial advisors: portfolio review, opportunity and fund-health checks, guided benchmark selection, guided portfolio building, wealth projections, and routing to Advisor Center web workflows. Requires the BlackRock Advisor Center connector and an Advisor Ce",
+   "url": "https://ac360-mcp.blackrock.com/mcp",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "box",
+   "title": "Box",
+   "by": "box.com",
+   "description": "",
+   "url": "https://mcp.box.com",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "cais",
+   "title": "CAIS",
+   "by": "caisgroup.com",
+   "description": "",
+   "url": "https://mcp.caisgroup.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "calendly",
+   "title": "Calendly",
+   "by": "calendly.com",
+   "description": "",
+   "url": "https://mcp.calendly.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "canva",
+   "title": "Canva",
+   "by": "Canva",
+   "description": "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server.",
+   "url": "https://mcp.canva.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "catalyst-by-zoho",
+   "title": "Catalyst by Zoho",
+   "by": "Catalyst by Zoho",
+   "description": "Official Claude Code plugin for Catalyst by Zoho — full-stack serverless cloud platform. With Skills that covers all services, SDKs, CLI, architecture patterns, pricing, migration guides, and Zoho MCP tool-based resource management.",
+   "url": "https://catalyst.zohomcp.com/mcp/message",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "circle-skills",
+   "title": "Circle",
+   "by": "Circle",
+   "description": "Ship stablecoin apps faster. Best-practice skills for USDC payments, cross-chain transfers, wallets, and smart contracts — plus Circle's MCP server for real-time SDK and documentation guidance.",
+   "url": "https://api.circle.com/v1/codegen/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "circleback",
+   "title": "Circleback",
+   "by": "circleback.ai",
+   "description": "Circleback conversational context integration. Search and access meetings, emails, calendar events, and more.",
+   "url": "https://circleback.ai/api/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "clay",
+   "title": "Clay",
+   "by": "clay.com",
+   "description": "",
+   "url": "https://api.clay.com/v3/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "clickhouse",
+   "title": "ClickHouse",
+   "by": "ClickHouse",
+   "description": "Connect Claude to your ClickHouse Cloud databases. Browse organizations, services, databases, and table schemas. Run read-only SQL queries against your data and get instant analytical answers. Monitor service backups, review billing costs, and inspect ClickPipe configurations - all through natural c",
+   "url": "https://mcp.clickhouse.cloud/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "clickup",
+   "title": "ClickUp",
+   "by": "clickup.com",
+   "description": "",
+   "url": "https://mcp.clickup.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "close",
+   "title": "Close",
+   "by": "close.com",
+   "description": "",
+   "url": "https://mcp.close.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "cloudflare",
+   "title": "Cloudflare",
+   "by": "cloudflare.com",
+   "description": "Skills for the Cloudflare developer platform: Workers, Durable Objects, Agents SDK, MCP servers, Wrangler CLI, and web performance.",
+   "url": "https://mcp.cloudflare.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "cockroachdb-cloud",
+   "title": "CockroachDB Cloud",
+   "by": "cockroachlabs.cloud",
+   "description": "",
+   "url": "https://cockroachlabs.cloud/mcp",
+   "headers": {
+    "mcp-cluster-id": "${COCKROACHDB_CLUSTER_ID}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "coderabbit",
+   "title": "CodeRabbit",
+   "by": "coderabbit.ai",
+   "description": "Your code review partner. CodeRabbit provides external validation using a specialized AI architecture and 40+ integrated static analyzers—offering a different perspective that catches bugs, security vulnerabilities, logic errors, and edge cases. Context-aware analysis via AST parsing and codegraph r",
+   "url": "https://mcp.coderabbit.ai",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "codspeed",
+   "title": "CodSpeed",
+   "by": "CodSpeed",
+   "description": "CodSpeed is the all-in-one performance testing toolkit. Dive into benchmarking results, flamegraphs, and performance comparisons — give Claude granular profiling context to pinpoint bottlenecks and autonomously iterate on performance via the CodSpeed MCP server.",
+   "url": "https://mcp.codspeed.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "common-room",
+   "title": "Common Room",
+   "by": "Common Room",
+   "description": "Turn Common Room into your GTM copilot. Research accounts and contacts, prep for calls with attendee profiles and talking points, and draft personalized outreach across email, LinkedIn, and phone.",
+   "url": "https://mcp.commonroom.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "confidence",
+   "title": "Confidence (docs)",
+   "by": "Spotify Confidence",
+   "description": "Access Confidence feature flags, experiments, and migration tools directly from Claude Code.",
+   "url": "https://mcp.confidence.dev/mcp/docs",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "confidence",
+   "title": "Confidence (flags)",
+   "by": "Spotify Confidence",
+   "description": "Access Confidence feature flags, experiments, and migration tools directly from Claude Code.",
+   "url": "https://mcp.confidence.dev/mcp/flags",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "conquest-planning",
+   "title": "Conquest Planning",
+   "by": "conquest-cloud.com",
+   "description": "",
+   "url": "https://api.conquest-cloud.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "consensus",
+   "title": "Consensus",
+   "by": "consensus.app",
+   "description": "",
+   "url": "https://mcp.consensus.app/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "crunchbase",
+   "title": "Crunchbase",
+   "by": "crunchbase.com",
+   "description": "",
+   "url": "https://mcp.crunchbase.com",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "daloopa",
+   "title": "Daloopa (docs)",
+   "by": "daloopa.com",
+   "description": "Financial analysis skills powered by Daloopa's institutional-grade data",
+   "url": "https://docs.daloopa.com/mcp",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "daloopa",
+   "title": "Daloopa (server)",
+   "by": "daloopa.com",
+   "description": "Financial analysis skills powered by Daloopa's institutional-grade data",
+   "url": "https://mcp.daloopa.com/server/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "datadog",
+   "title": "Datadog",
+   "by": "datadoghq.com",
+   "description": "",
+   "url": "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "docusign",
+   "title": "DocuSign",
+   "by": "docusign.com",
+   "description": "",
+   "url": "https://mcp.docusign.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "dropbox",
+   "title": "Dropbox",
+   "by": "dropbox.com",
+   "description": "",
+   "url": "https://mcp.dropbox.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "egnyte",
+   "title": "Egnyte",
+   "by": "egnyte.com",
+   "description": "",
+   "url": "https://mcp-server.egnyte.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "emergent",
+   "title": "Emergent",
+   "by": "emergent.sh",
+   "description": "",
+   "url": "https://mcp.emergent.sh",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "expensify",
+   "title": "Expensify",
+   "by": "expensify.com",
+   "description": "",
+   "url": "https://www.expensify.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "expo",
+   "title": "Expo",
+   "by": "expo.dev",
+   "description": "Official Expo skills for building, deploying, upgrading, and debugging React Native apps with Expo. Covers UI development with Expo Router, SwiftUI and Jetpack Compose components, Tailwind CSS setup, API routes, data fetching, CI/CD workflows, App Store and Play Store deployment, SDK upgrades, DOM c",
+   "url": "https://mcp.expo.dev/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "factset",
+   "title": "FactSet",
+   "by": "factset.com",
+   "description": "",
+   "url": "https://mcp.factset.com/content/v1",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "figma",
+   "title": "Figma",
+   "by": "figma.com",
+   "description": "Figma design platform integration. Access design files, extract component information, read design tokens, and translate designs into code. Bridge the gap between design and development workflows.",
+   "url": "https://mcp.figma.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "firecrawl",
+   "title": "Firecrawl",
+   "by": "firecrawl.dev",
+   "description": "Web scraping and crawling powered by Firecrawl. Turn any website into clean, LLM-ready markdown or structured data. Scrape single pages, crawl entire sites, search the web, and extract structured information. Includes an AI agent for autonomous multi-source data gathering - just describe what you ne",
+   "url": "https://mcp.firecrawl.dev/v2/mcp-search",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "fireflies",
+   "title": "Fireflies",
+   "by": "fireflies.ai",
+   "description": "",
+   "url": "https://api.fireflies.ai/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "flourish-financial",
+   "title": "Flourish Financial",
+   "by": "flourish.com",
+   "description": "",
+   "url": "https://www.flourish.com/api/mcp/v2.0",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "forge",
+   "title": "Atlassian Forge",
+   "by": "atlassian.com",
+   "description": "",
+   "url": "https://mcp.atlassian.com/v1/forge/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "franklin-templeton",
+   "title": "Franklin Templeton",
+   "by": "frk.com",
+   "description": "",
+   "url": "https://api.frk.com/mcp/v1/ft-funds-insights/mcp",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "fullstory",
+   "title": "Fullstory",
+   "by": "Fullstory",
+   "description": "Connect Claude to Fullstory to query behavioral analytics, session replays, and customer experience insights.",
+   "url": "https://api.fullstory.com/mcp/fullstory",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "gc-ai",
+   "title": "GC AI",
+   "by": "GC AI",
+   "description": "Work in your GC AI legal knowledge base from Claude: upload documents, run review playbooks, and ask questions grounded in your own files, all as you.",
+   "url": "https://app.gc.ai/api/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "github",
+   "title": "GitHub",
+   "by": "githubcopilot.com",
+   "description": "",
+   "url": "https://api.githubcopilot.com/mcp",
+   "headers": {
+    "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "gitlab",
+   "title": "GitLab",
+   "by": "gitlab.com",
+   "description": "GitLab DevOps platform integration. Manage repositories, merge requests, CI/CD pipelines, issues, and wikis. Full access to GitLab's comprehensive DevOps lifecycle tools.",
+   "url": "https://gitlab.com/api/v4/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "gmail",
+   "title": "Gmail",
+   "by": "googleapis.com",
+   "description": "",
+   "url": "https://gmailmcp.googleapis.com/mcp/v1",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "gong",
+   "title": "Gong",
+   "by": "gong.io",
+   "description": "",
+   "url": "https://mcp.gong.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "google-calendar",
+   "title": "Google Calendar",
+   "by": "googleapis.com",
+   "description": "",
+   "url": "https://calendarmcp.googleapis.com/mcp/v1",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "google-drive",
+   "title": "Google Drive",
+   "by": "googleapis.com",
+   "description": "",
+   "url": "https://drivemcp.googleapis.com/mcp/v1",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "govtribe",
+   "title": "GovTribe",
+   "by": "GovTribe",
+   "description": "Government contracting research and capture workflows in Claude: opportunity and pipeline briefs, bid/no-bid and competitor analysis, price-to-win and proposal prep, powered by the GovTribe connector.",
+   "url": "https://govtribe.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "grafana-cloud-mcp",
+   "title": "Grafana Cloud",
+   "by": "Grafana",
+   "description": "Hosted MCP server for AI-assisted Grafana Cloud observability — no local installation required.",
+   "url": "https://mcp.grafana.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "granola",
+   "title": "Granola",
+   "by": "granola.ai",
+   "description": "",
+   "url": "https://mcp.granola.ai/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "grasp",
+   "title": "Grasp",
+   "by": "grasp-ai.com",
+   "description": "Deal-work workflows powered by Grasp company lookup, table creation, import, buyer, transaction, table enrichment, contact, and market research tools.",
+   "url": "https://app.grasp-ai.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "greptile",
+   "title": "Greptile",
+   "by": "Greptile",
+   "description": "AI code review agent for GitHub and GitLab. View and resolve Greptile's PR review comments, run reviews on your working branch, and search your organization's knowledge base and coding patterns, directly from Claude Code.",
+   "url": "https://api.greptile.com/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "guru",
+   "title": "Guru",
+   "by": "getguru.com",
+   "description": "",
+   "url": "https://mcp.api.getguru.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "honeycomb",
+   "title": "Honeycomb",
+   "by": "Honeycomb",
+   "description": "Skills, agents, and workflows for Honeycomb observability — query patterns, production investigations, SLOs, OpenTelemetry instrumentation, and Beeline migration. Designed to complement the Honeycomb MCP server.",
+   "url": "https://mcp.honeycomb.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "hostinger",
+   "title": "Hostinger",
+   "by": "Hostinger",
+   "description": "Deploy, manage and monitor your Hostinger services directly from Claude Code. The plugin connects Claude to Hostinger's remote MCP server, so you can ship sites and apps, manage domains and DNS, run WordPress and operate VPS servers without leaving your coding environment. There's nothing to install",
+   "url": "https://mcp.hostinger.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "hunter",
+   "title": "Hunter",
+   "by": "Hunter.io",
+   "description": "Find and verify professional email addresses, search contacts by domain, and enrich company data -- directly in Claude.",
+   "url": "https://mcp.hunter.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "icapital",
+   "title": "iCapital",
+   "by": "icapitalnetwork.com",
+   "description": "",
+   "url": "https://s.icapitalnetwork.com/icapital/api/v1/icapital-mcp/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "incident-io",
+   "title": "incident.io",
+   "by": "incident.io",
+   "description": "Work with incident.io from Claude: respond to and investigate incidents, check on-call schedules and escalations, and author the runbooks, skills and architecture docs that incident.io investigations draw on. Bundles the official incident.io MCP server (OAuth on first use).",
+   "url": "https://mcp.incident.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "intercom",
+   "title": "Intercom",
+   "by": "intercom.com",
+   "description": "Intercom integration for Claude Code. Search conversations, analyze customer support patterns, look up contacts and companies, and install the Intercom Messenger. Connect your Intercom workspace to get real-time insights from customer data.",
+   "url": "https://mcp.intercom.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "intuit-quickbooks",
+   "title": "QuickBooks",
+   "by": "intuit.com",
+   "description": "",
+   "url": "https://ai-inc.quickbooks.intuit.com/v1/mcp",
+   "headers": {},
+   "access": "key"
+  },
+  {
+   "name": "jump",
+   "title": "Jump",
+   "by": "jumpapp.com",
+   "description": "",
+   "url": "https://my.jumpapp.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "klaviyo",
+   "title": "Klaviyo",
+   "by": "klaviyo.com",
+   "description": "",
+   "url": "https://mcp.klaviyo.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "leadfeeder",
+   "title": "Leadfeeder",
+   "by": "Leadfeeder",
+   "description": "Turn website visitor signals into pipeline with Leadfeeder: daily visitor briefs, visitor company research, buyer and contact discovery, personalised outreach drafts, and adding companies to your Leadfeeder lists, via the Leadfeeder connector. Requires a Leadfeeder account.",
+   "url": "https://mcp.leadfeeder.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "linear",
+   "title": "Linear",
+   "by": "linear.app",
+   "description": "Linear issue tracking integration. Create issues, manage projects, update statuses, search across workspaces, and streamline your software development workflow with Linear's modern issue tracker.",
+   "url": "https://mcp.linear.app/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "linq-alpha",
+   "title": "Linq Alpha",
+   "by": "LinqAlpha",
+   "description": "LinqAlpha financial research in Claude: guided setup for the LinqAlpha connector, capability-based source selection for fundamentals, estimates, transcripts, filings and market data, and an optional, opt-in default-source preference you can remove at any time. Requires a LinqAlpha account.",
+   "url": "https://api.linqalpha.com/v1/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "lseg",
+   "title": "LSEG",
+   "by": "LSEG-API-Samples",
+   "description": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics.",
+   "url": "https://api.analytics.lseg.com/lfa/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "mapbox",
+   "title": "Mapbox",
+   "by": "Mapbox",
+   "description": "Mapbox skills and MCP servers for building location-aware applications with AI. Includes geospatial tools, style management, and patterns for web, iOS, Android, and AI agent frameworks.",
+   "url": "https://mcp.mapbox.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "mapbox",
+   "title": "Mapbox (mcp-devkit)",
+   "by": "Mapbox",
+   "description": "Mapbox skills and MCP servers for building location-aware applications with AI. Includes geospatial tools, style management, and patterns for web, iOS, Android, and AI agent frameworks.",
+   "url": "https://mcp-devkit.mapbox.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "mapbox",
+   "title": "Mapbox (mcp-docs)",
+   "by": "Mapbox",
+   "description": "Mapbox skills and MCP servers for building location-aware applications with AI. Includes geospatial tools, style management, and patterns for web, iOS, Android, and AI agent frameworks.",
+   "url": "https://mcp-docs.mapbox.com/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "maven-bio",
+   "title": "Maven Bio",
+   "by": "MavenBio",
+   "description": "Evidence-backed BioPharma research workflows over Maven Bio's drug, trial, company, and deal knowledge graph. Skills for competitive pipelines, indication landscapes, asset profiles, deal and financing activity, and evidence synthesis grounded in FDA, SEC, clinical, and press sources. Requires a Mav",
+   "url": "https://mcp.mavenbio.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "mercadopago",
+   "title": "Mercado Pago",
+   "by": "Mercado Pago Developer Experience",
+   "description": "Mercado Pago full-product integration toolkit. One agent routes to four orchestration skills (mp-integrate wizard, mp-webhooks, mp-test-setup, mp-review) that pull every endpoint, payload, and snippet live from the official Mercado Pago MCP server. The MCP must always be connected — there is no offl",
+   "url": "https://mcp.mercadopago.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "microsoft-docs",
+   "title": "Microsoft Docs",
+   "by": "MicrosoftDocs",
+   "description": "Access official Microsoft documentation, API references, and code samples for Azure, .NET, Windows, and more.",
+   "url": "https://learn.microsoft.com/api/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "mintlify",
+   "title": "Mintlify",
+   "by": "mintlify.com",
+   "description": "Build beautiful documentation sites with Mintlify. Convert non-markdown files into properly formatted MDX pages, add and modify content with correct component use, and automate documentation updates.",
+   "url": "https://mcp.mintlify.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "miro",
+   "title": "Miro",
+   "by": "Miro",
+   "description": "Secure access to Miro boards. Enables AI to read board context, create diagrams, and generate code with enterprise-grade security.",
+   "url": "https://mcp.miro.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "monday-crm",
+   "title": "monday CRM",
+   "by": "monday.com",
+   "description": "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dash",
+   "url": "https://mcp.monday.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "moneyguide",
+   "title": "Moneyguide",
+   "by": "moneyguidepro.com",
+   "description": "",
+   "url": "https://www.moneyguidepro.com/ifa/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "mongodb-atlas",
+   "title": "MongoDB Atlas",
+   "by": "MongoDB",
+   "description": "Connect to MongoDB Atlas clusters only through the Atlas Managed MCP Server. Sign in with your Atlas account to explore data, manage collections, optimize queries, generate reliable code with MongoDB best practices, and manage Atlas resources such as clusters, projects, database users, and network a",
+   "url": "https://mcp.mongodb.com",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "morningstar",
+   "title": "Morningstar",
+   "by": "morningstar.com",
+   "description": "",
+   "url": "https://mcp.morningstar.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "msci",
+   "title": "MSCI",
+   "by": "msci.com",
+   "description": "",
+   "url": "https://mcp.msci.com/mcp/v1.0/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "myob",
+   "title": "MYOB",
+   "by": "myob.com",
+   "description": "",
+   "url": "https://mcp.myob.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "neon",
+   "title": "Neon",
+   "by": "neon.tech",
+   "description": "Manage your Neon projects and databases with the neon-postgres agent skill and the Neon MCP Server.",
+   "url": "https://mcp.neon.tech/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "netlify-skills",
+   "title": "Netlify",
+   "by": "netlify.app",
+   "description": "Netlify platform skills for Claude Code — functions, edge functions, blobs, database, image CDN, forms, config, CLI, frameworks, caching, AI gateway, and deployment.",
+   "url": "https://netlify-mcp.netlify.app/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "nevis",
+   "title": "Nevis",
+   "by": "neviswealth.com",
+   "description": "",
+   "url": "https://app.neviswealth.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "newrelic",
+   "title": "New Relic",
+   "by": "New Relic",
+   "description": "New Relic observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug Kubernetes, write NRQL queries, and respond to alerts — all from your terminal using New Relic telemetry data.",
+   "url": "https://mcp.newrelic.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "nimble",
+   "title": "Nimble",
+   "by": "Nimbleway",
+   "description": "Nimble web data toolkit — search, extract, map, crawl the web and work with structured data agents",
+   "url": "https://mcp.nimbleway.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "notion",
+   "title": "Notion",
+   "by": "notion.com",
+   "description": "Notion workspace integration. Search pages, create and update documents, manage databases, and access your team's knowledge base directly from Claude Code for seamless documentation workflows.",
+   "url": "https://mcp.notion.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "orion-advisor-solutions",
+   "title": "Orion Advisor Solutions",
+   "by": "oriondenali.ai",
+   "description": "",
+   "url": "https://gateway.oriondenali.ai/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "ot",
+   "title": "Open Targets",
+   "by": "opentargets.org",
+   "description": "",
+   "url": "https://mcp.platform.opentargets.org/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "otter-ai",
+   "title": "Otter.ai",
+   "by": "otter.ai",
+   "description": "",
+   "url": "https://mcp.otter.ai/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "outreach",
+   "title": "Outreach",
+   "by": "outreach.io",
+   "description": "",
+   "url": "https://api.outreach.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "owkin",
+   "title": "Owkin",
+   "by": "owkin.com",
+   "description": "",
+   "url": "https://mcp.k.owkin.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "pagerduty",
+   "title": "PagerDuty",
+   "by": "PagerDuty",
+   "description": "Enhance code quality and security through PagerDuty risk scoring and incident correlation. Score pre-commit diffs against historical incident data and surface deployment risk before you ship.",
+   "url": "https://mcp.pagerduty.com/mcp",
+   "headers": {
+    "Authorization": "Token token=${PAGERDUTY_API_KEY}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "paypal",
+   "title": "PayPal",
+   "by": "paypal.com",
+   "description": "",
+   "url": "https://mcp.paypal.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "pendo-analytics",
+   "title": "Pendo Analytics (app v0 shttp)",
+   "by": "Pendo",
+   "description": "Bring Pendo product analytics into Claude Code: account health, feature adoption, session replay lookup and triage, feedback analysis, and data-informed planning grounded in real usage data. Requires the Pendo connector and a Pendo subscription.",
+   "url": "https://app.pendo.io/mcp/v0/shttp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "pendo-analytics",
+   "title": "Pendo Analytics (novus-api)",
+   "by": "Pendo",
+   "description": "Bring Pendo product analytics into Claude Code: account health, feature adoption, session replay lookup and triage, feedback analysis, and data-informed planning grounded in real usage data. Requires the Pendo connector and a Pendo subscription.",
+   "url": "https://novus-api.pendo.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "planetscale",
+   "title": "PlanetScale",
+   "by": "pscale.dev",
+   "description": "An authenticated hosted MCP server that accesses your PlanetScale organizations, databases, branches, schema, and Insights data. Query against your data, surface slow queries, and get organizational and account information.",
+   "url": "https://mcp.pscale.dev/mcp/planetscale",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "posthog",
+   "title": "PostHog",
+   "by": "PostHog",
+   "description": "Access PostHog analytics, feature flags, experiments, error tracking, and insights directly from Claude Code.",
+   "url": "https://mcp.posthog.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "prisma",
+   "title": "Prisma",
+   "by": "prisma.io",
+   "description": "Prisma MCP integration for Postgres database management, schema migrations, SQL queries, and connection string management. Provision Prisma Postgres databases, run migrations, and interact with your data directly.",
+   "url": "https://mcp.prisma.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "qt-development-skills",
+   "title": "Qt Development",
+   "by": "Qt Group",
+   "description": "Agentic engineering skills for Qt software development — Qt C++/QML code review, QML coding, and Qt C++/QML code documentation.",
+   "url": "https://qt-docs-mcp.qt.io/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "railway",
+   "title": "Railway",
+   "by": "railway.com",
+   "description": "Deploy and manage apps, databases, and infrastructure on Railway. Covers project setup, deploys, environment configuration, networking, troubleshooting, and monitoring.",
+   "url": "https://mcp.railway.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "ramp",
+   "title": "Ramp",
+   "by": "ramp.com",
+   "description": "",
+   "url": "https://mcp.ramp.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "render",
+   "title": "Render",
+   "by": "Render",
+   "description": "Deploy, debug, and monitor applications on Render. Includes skills, an agent, slash commands, and a render.yaml validation hook.",
+   "url": "https://mcp.render.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "resend",
+   "title": "Resend",
+   "by": "Resend",
+   "description": "Agent skills for working with Resend to send and receive emails — email API integration, agent inbox, CLI, React Email components, and deliverability best practices. Includes the Resend MCP server.",
+   "url": "https://mcp.resend.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "revenuecat",
+   "title": "RevenueCat",
+   "by": "RevenueCat",
+   "description": "Configure RevenueCat projects, apps, products, entitlements, and offerings directly from Claude Code. Manage your in-app purchase backend without leaving your development workflow.",
+   "url": "https://mcp.revenuecat.ai/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "ringex-chat",
+   "title": "RingEX Chat",
+   "by": "ringcentral.com",
+   "description": "",
+   "url": "https://mcp.labs.ringcentral.com/ringex/v1.1.0/team-chat",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "rootly",
+   "title": "Rootly",
+   "by": "Rootly",
+   "description": "Full-lifecycle incident management: deploy safety, incident response, on-call management, and retrospectives.",
+   "url": "https://mcp.rootly.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "sp-global",
+   "title": "S&P Global",
+   "by": "kensho.com",
+   "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries",
+   "url": "https://kfinance.kensho.com/integrations/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "salesforce",
+   "title": "Salesforce",
+   "by": "salesforce.com",
+   "description": "",
+   "url": "https://api.salesforce.com/platform/mcp/v1/platform/headless-360",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "sanity",
+   "title": "Sanity",
+   "by": "Sanity",
+   "description": "Sanity content platform integration with MCP server, agent skills, and slash commands. Query and author content, build and optimize GROQ queries, design schemas, and set up Visual Editing.",
+   "url": "https://mcp.sanity.io",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "schwab",
+   "title": "Schwab",
+   "by": "schwabinstitutional.com",
+   "description": "",
+   "url": "https://agent.schwabinstitutional.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "shippo",
+   "title": "Shippo",
+   "by": "Shippo",
+   "description": "Shippo connects you to USPS, UPS, FedEx, DHL, and 40+ carriers, so you can handle a shipment end to end right inside Claude. Compare live rates and pick the cheapest or best option, buy and print labels (domestic and international, with customs declarations), validate and standardize addresses, and ",
+   "url": "https://mcp.shippo.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "shopify",
+   "title": "Shopify",
+   "by": "shopify.com",
+   "description": "",
+   "url": "https://setup.shopify.com/mcp",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "similarweb",
+   "title": "Similarweb",
+   "by": "similarweb.com",
+   "description": "",
+   "url": "https://mcp.similarweb.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "slack",
+   "title": "Slack",
+   "by": "slack.com",
+   "description": "Slack workspace integration. Search messages, access channels, read threads, and stay connected with your team's communications while coding. Find relevant discussions and context quickly.",
+   "url": "https://mcp.slack.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "sonatype-guide",
+   "title": "Sonatype Guide",
+   "by": "sonatype.com",
+   "description": "Sonatype Guide MCP server for software supply chain intelligence and dependency security. Analyze dependencies for vulnerabilities, get secure version recommendations, and check component quality metrics.",
+   "url": "https://mcp.guide.sonatype.com/mcp",
+   "headers": {
+    "Authorization": "Bearer ${SONATYPE_GUIDE_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "square",
+   "title": "Square",
+   "by": "squareup.com",
+   "description": "",
+   "url": "https://mcp.squareup.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "stripe",
+   "title": "Stripe",
+   "by": "stripe.com",
+   "description": "Stripe development plugin for Claude",
+   "url": "https://mcp.stripe.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "supabase",
+   "title": "Supabase",
+   "by": "supabase.com",
+   "description": "Supabase MCP integration for database operations, authentication, storage, and real-time subscriptions. Manage your Supabase projects, run SQL queries, and interact with your backend directly.",
+   "url": "https://mcp.supabase.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "supermetrics",
+   "title": "Supermetrics",
+   "by": "supermetrics.com",
+   "description": "",
+   "url": "https://mcp.supermetrics.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "synapse",
+   "title": "Synapse",
+   "by": "synapse.org",
+   "description": "",
+   "url": "https://mcp.synapse.org/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "synthflow",
+   "title": "Synthflow (docs _mcp server)",
+   "by": "Synthflow",
+   "description": "Connects Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for reviewing calls and auditing agent prompts, plus a docs-search connector.",
+   "url": "https://docs.synthflow.ai/_mcp/server",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "synthflow",
+   "title": "Synthflow (mcp mcp)",
+   "by": "Synthflow",
+   "description": "Connects Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for reviewing calls and auditing agent prompts, plus a docs-search connector.",
+   "url": "https://mcp.synthflow.ai/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "tamarac",
+   "title": "Tamarac",
+   "by": "envestnet.io",
+   "description": "",
+   "url": "https://envestnet.io/mcp/tamarac",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "temporal-docs",
+   "title": "Temporal Docs",
+   "by": "kapa.ai",
+   "description": "",
+   "url": "https://temporal.mcp.kapa.ai",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "tinyfish",
+   "title": "TinyFish",
+   "by": "tinyfish.ai",
+   "description": "The complete web toolkit for your agent. Search the web and get answers in milliseconds. Fetch any URL and get clean markdown content back. Send a browser agent to navigate sites, fill forms, and extract structured data. Spin up a headless browser for full programmatic control when you need it.",
+   "url": "https://agent.tinyfish.ai/mcp",
+   "headers": {
+    "X-API-Key": "${TINYFISH_API_KEY:-}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "trello",
+   "title": "Trello",
+   "by": "trello.com",
+   "description": "",
+   "url": "https://mcp.trello.com/v1",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "twilio-developer-kit",
+   "title": "Twilio",
+   "by": "Twilio",
+   "description": "Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products.",
+   "url": "https://mcp.twilio.com/docs",
+   "headers": {},
+   "access": "open"
+  },
+  {
+   "name": "unstructured-foundation",
+   "title": "Unstructured Foundation",
+   "by": "Unstructured-IO",
+   "description": "Connect sources and search processed documents with Unstructured Foundation. Provides MCP access to source setup, processing status, document search, and document retrieval.",
+   "url": "https://mcp.foundation.unstructured.io/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "valtown",
+   "title": "Val Town",
+   "by": "Val Town",
+   "description": "Build and deploy on Val Town. Bundles the Val Town MCP server and platform skills (HTTP vals, cron/intervals, SQLite, email, OAuth, React UI, third-party integrations, templates).",
+   "url": "https://api.val.town/v3/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "vanta",
+   "title": "Vanta",
+   "by": "Vanta",
+   "description": "The Vanta plugin connects Claude Code to Vanta's security and compliance platform through the Vanta MCP server. It combines Vanta's test-specific remediation intelligence with your local repository context to help you fix compliance failures faster.",
+   "url": "https://mcp.vanta.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "vanta",
+   "title": "Vanta (aus)",
+   "by": "Vanta",
+   "description": "The Vanta plugin connects Claude Code to Vanta's security and compliance platform through the Vanta MCP server. It combines Vanta's test-specific remediation intelligence with your local repository context to help you fix compliance failures faster.",
+   "url": "https://mcp.aus.vanta.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "vanta",
+   "title": "Vanta (eu)",
+   "by": "Vanta",
+   "description": "The Vanta plugin connects Claude Code to Vanta's security and compliance platform through the Vanta MCP server. It combines Vanta's test-specific remediation intelligence with your local repository context to help you fix compliance failures faster.",
+   "url": "https://mcp.eu.vanta.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "vercel",
+   "title": "Vercel",
+   "by": "vercel.com",
+   "description": "Vercel deployment platform integration. Manage deployments, check build status, access logs, configure domains, and control your frontend infrastructure directly from Claude Code.",
+   "url": "https://mcp.vercel.com",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "wealth-com",
+   "title": "Wealth.com",
+   "by": "wealth.com",
+   "description": "",
+   "url": "https://mcp.wealth.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "wealthbox",
+   "title": "Wealthbox",
+   "by": "crmworkspace.com",
+   "description": "",
+   "url": "https://mcp.crmworkspace.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "wiley",
+   "title": "Wiley",
+   "by": "scholargateway.ai",
+   "description": "",
+   "url": "https://connector.scholargateway.ai/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "windsor-ai",
+   "title": "Windsor.ai",
+   "by": "Windsor.ai",
+   "description": "Connect Claude Code to 325+ business data sources via Windsor.ai. Query marketing, sales, CRM, ecommerce, finance, and analytics data from Google Ads, Meta, HubSpot, Salesforce, Shopify, Stripe, and hundreds more — directly from your terminal.",
+   "url": "https://mcp.windsor.ai",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "wingspan",
+   "title": "Wingspan",
+   "by": "Wingspan",
+   "description": "Ask Claude about the contractors you pay through Wingspan, what you owe them, and what is holding up a payment, then onboard contractors and log payments as drafts, with a preview before anything is written. Requires a Wingspan account; bundles the Wingspan MCP server (OAuth on first use).",
+   "url": "https://api.wingspan.app/v3/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "wix",
+   "title": "Wix",
+   "by": "wix.com",
+   "description": "",
+   "url": "https://mcp.wix.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "xero",
+   "title": "Xero",
+   "by": "xero.com",
+   "description": "",
+   "url": "https://mcp.xero.com/mcp",
+   "headers": {},
+   "access": "client"
+  },
+  {
+   "name": "youdotcom-agent-skills",
+   "title": "You.com",
+   "by": "You.com",
+   "description": "You.com agent skills for web search, research with citations, and content extraction. Guided integrations for Vercel AI SDK, Claude Agent SDK, OpenAI Agents SDK, crewAI, LangChain, Microsoft Teams.ai, direct REST API, and bash CLI.",
+   "url": "https://api.you.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "youdotcom-agent-skills",
+   "title": "You.com (finance)",
+   "by": "You.com",
+   "description": "You.com agent skills for web search, research with citations, and content extraction. Guided integrations for Vercel AI SDK, Claude Agent SDK, OpenAI Agents SDK, crewAI, LangChain, Microsoft Teams.ai, direct REST API, and bash CLI.",
+   "url": "https://api.you.com/mcp/finance",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "youdotcom-agent-skills",
+   "title": "You.com (research)",
+   "by": "You.com",
+   "description": "You.com agent skills for web search, research with citations, and content extraction. Guided integrations for Vercel AI SDK, Claude Agent SDK, OpenAI Agents SDK, crewAI, LangChain, Microsoft Teams.ai, direct REST API, and bash CLI.",
+   "url": "https://api.you.com/mcp/research",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "zapier",
+   "title": "Zapier",
+   "by": "zapier.com",
+   "description": "Connect 8,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.",
+   "url": "https://mcp.zapier.com/api/v1/connect",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "zocks",
+   "title": "Zocks",
+   "by": "zocks.io",
+   "description": "",
+   "url": "https://mcp.zocks.io/v1/mcp",
+   "headers": {},
+   "access": "sign-in"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/zoom/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom (canvas)",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/canvas/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_CANVAS_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom (chat)",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/chat/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_CHAT_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom (meeting)",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/meeting/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_MEETINGS_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom (revenue_accelerator)",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/revenue_accelerator/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_REVENUE_ACCELERATOR_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom (tasks)",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/tasks/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_TASKS_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoom-plugin",
+   "title": "Zoom (whiteboard)",
+   "by": "zoom.us",
+   "description": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows.",
+   "url": "https://mcp.zoom.us/mcp/whiteboard/streamable",
+   "headers": {
+    "Authorization": "Bearer ${ZOOM_WHITEBOARD_MCP_ACCESS_TOKEN}"
+   },
+   "access": "key"
+  },
+  {
+   "name": "zoominfo",
+   "title": "ZoomInfo",
+   "by": "ZoomInfo",
+   "description": "Search companies and contacts, enrich leads, find lookalikes, and get AI-ranked contact recommendations. Pre-built skills chain multiple ZoomInfo tools into complete B2B sales workflows.",
+   "url": "https://mcp.zoominfo.com/mcp",
+   "headers": {},
+   "access": "sign-in"
+  }
+ ]
+}

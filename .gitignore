@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+
+# Private notes
+/memory/
+/.claude/
+
+# State the server writes here when STATE_DIRECTORY is not set
+/mcp.json
+/mcp-auth.json
+/providers.json
+/accounts.json
+/skills.json
+/marketplace.json
+/models-dev.json
+/sessions/
+/members/
+/plugins/
+/shares/

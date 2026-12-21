@@ -1,0 +1,16 @@
+[Unit]
+Description=OpenCode Web
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/opencode-web
+EnvironmentFile=/etc/opencode-web.env
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+DynamicUser=yes
+# /var/lib/opencode-web: mcp.json (remote MCP servers added in Settings)
+StateDirectory=opencode-web
+
+[Install]
+WantedBy=multi-user.target

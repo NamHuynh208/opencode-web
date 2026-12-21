@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenCode</title>
+<link rel="icon" type="image/svg+xml" href="/icons/favicon-v3.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/icons/favicon-96x96-v3.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-v3.png">
+<script>
+  // opencode's v2 tokens switch on data-color-scheme: the saved theme, or the OS setting.
+  const scheme = matchMedia('(prefers-color-scheme: dark)');
+  window.applyScheme = () => {
+    const theme = localStorage.getItem('theme') || 'system';
+    document.documentElement.dataset.colorScheme = theme === 'system' ? (scheme.matches ? 'dark' : 'light') : theme;
+  };
+  applyScheme();
+  scheme.addEventListener('change', applyScheme);
+</script>
+<link rel="stylesheet" href="/style.css?v=9">
+<script>
+  // The chosen opencode theme; each one also carries the code colors.
+  window.applyTheme = () => {
+    const saved = localStorage.getItem('theme-id') || '';
+    const id = /^[\w-]+$/.test(saved) ? saved : 'oc-2';
+    const old = document.getElementById('theme-css');
+    const link = Object.assign(document.createElement('link'), { id: 'theme-css', rel: 'stylesheet', href: `/oc/themes/${id}.css` });
+    link.setAttribute('blocking', 'render'); // no flash of the default colors
+    link.onload = () => old?.remove();
+    document.head.append(link);
+  };
+  applyTheme();
+</script>
+<link rel="stylesheet" href="/vendor/katex/katex.min.css">
+<script src="/vendor/marked.umd.js"></script>
+<script src="/vendor/purify.min.js"></script>
+<script src="/vendor/diff.min.js"></script>
+<script src="/vendor/katex/katex.min.js"></script>
+</head>
+<body>
+<header id="titlebar">
+  <button id="open-home" class="icon-button wide" type="button"><span data-icon="sessions-stack"></span></button>
+  <button id="search-sessions" class="icon-button wide" type="button"><span data-icon="magnifying-glass"></span></button>
+  <nav id="tabs" aria-label="Phiên đang mở"></nav>
+  <button id="new-tab" class="icon-button" type="button"><span data-icon="plus"></span></button>
+</header>
+
+<aside id="sidebar">
+  <button id="side-home" class="nav-row" type="button"><span data-icon="sessions-stack"></span>Trang chủ</button>
+  <button id="side-search" class="nav-row" type="button"><span data-icon="magnifying-glass"></span>Tìm kiếm phiên</button>
+  <button id="new-session" class="nav-row" type="button"><span data-icon="plus"></span>Phiên mới</button>
+  <nav id="sessions" aria-label="Các phiên"></nav>
+  <button id="side-settings" class="nav-row" type="button"><span data-icon="settings-gear"></span>Cài đặt</button>
+</aside>
+
+<main id="main">
+  <section id="home" class="page" hidden>
+    <div class="home-columns">
+      <aside class="home-side">
+        <div class="home-heading"><h2>Dự án</h2><button id="add-project" class="icon-button" type="button"><span data-icon="folder-add-left"></span></button></div>
+        <nav id="projects" aria-label="Dự án"></nav>
+        <button id="open-settings" class="nav-row" type="button"><span data-icon="settings-gear"></span>Cài đặt</button>
+      </aside>
+      <div class="home-main">
+        <label class="search-box"><span data-icon="magnifying-glass"></span><input id="home-search" type="search" placeholder="Tìm kiếm phiên" autocomplete="off" aria-label="Tìm kiếm phiên"></label>
+        <div id="home-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="settings" role="dialog" aria-modal="true" aria-label="Cài đặt" hidden>
+    <div class="settings-window">
+      <header class="settings-head"><h2>Cài đặt</h2><button id="close-settings" class="icon-button" type="button" aria-label="Đóng"><span data-icon="close"></span></button></header>
+      <aside class="settings-side">
+        <label class="search-box"><span data-icon="magnifying-glass"></span><input id="settings-search" type="search" placeholder="Tìm kiếm" autocomplete="off" aria-label="Tìm kiếm"></label>
+        <nav id="settings-tabs" role="tablist" aria-label="Cài đặt"></nav>
+      </aside>
+      <div id="settings-body"></div>
+    </div>
+  </section>
+
+  <div id="session-body">
+    <section id="conversation" class="page">
+      <div id="session-header">
+        <span id="session-avatar"></span>
+        <span id="session-project"></span>
+        <span class="slash" aria-hidden="true">/</span>
+        <span id="session-title" title="Bấm đúp để đổi tên"></span>
+        <input id="session-title-input" class="title-input" hidden aria-label="Tên phiên">
+        <button id="session-menu-button" class="icon-button" type="button" aria-label="Tuỳ chọn phiên" aria-haspopup="menu"><span data-icon="outline-dots"></span></button>
+        <span class="spacer"></span>
+        <button id="context" type="button"></button>
+        <button id="session-details" class="icon-button" type="button" aria-label="Tiện ích mở rộng" title="Tiện ích mở rộng" aria-haspopup="menu"><span data-icon="window-analytics"></span></button>
+        <button id="toggle-panel" class="icon-button" type="button"><span data-icon="layout-right"></span></button>
+      </div>
+      <section id="timeline" aria-live="polite"><div id="turns"></div></section>
+      <div id="wordmark" aria-hidden="true"></div>
+      <div id="dock">
+        <div id="permission" hidden></div>
+        <div id="todos" hidden></div>
+        <div id="popup" role="listbox" hidden></div>
+        <form id="composer">
+          <div id="attachments" hidden></div>
+          <label for="input" class="sr-only">Yêu cầu</label>
+          <textarea id="input" rows="1" autocomplete="off"></textarea>
+          <div class="composer-bar">
+            <button id="add" class="icon-button" type="button" aria-label="Thêm" title="Thêm" aria-haspopup="menu"><span data-icon="plus"></span></button>
+            <button id="agent" class="chip" type="button" aria-haspopup="menu"><span id="agent-name" class="text"></span><span data-icon="chevron-down"></span></button>
+            <button id="model" class="chip" type="button" aria-haspopup="dialog"><span id="model-provider"></span><span id="model-name" class="text"></span><span data-icon="chevron-down"></span></button>
+            <button id="effort" class="chip" type="button" aria-haspopup="menu" hidden><span id="effort-name" class="text"></span><span data-icon="chevron-down"></span></button>
+            <span class="spacer"></span>
+            <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+            <button id="stop" class="send" type="button" hidden aria-label="Dừng"><span data-icon="stop"></span></button>
+            <button id="send" class="send" type="submit" aria-label="Gửi" title="Gửi (Enter)"><span data-icon="arrow-up"></span></button>
+          </div>
+        </form>
+        <div id="draft-row">
+          <button id="pick-folder" class="chip" type="button"></button>
+          <span class="spacer"></span>
+          <span id="draft-note"></span>
+        </div>
+      </div>
+    </section>
+
+    <aside id="panel" class="page" hidden>
+      <div id="panel-resize" role="separator" aria-orientation="vertical"></div>
+      <div class="panel-tabs" role="tablist"></div>
+      <div id="panel-body"></div>
+    </aside>
+  </div>
+</main>
+
+<div id="menu" data-component="menu-v2-content" role="menu" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="tooltip" data-component="tooltip-v2" role="tooltip" hidden></div>
+
+<dialog id="model-dialog" class="palette" aria-label="Chọn mô hình">
+  <label class="search-box"><span data-icon="magnifying-glass"></span><input id="model-search" placeholder="Tìm kiếm mô hình" autocomplete="off" aria-label="Tìm kiếm mô hình"></label>
+  <div id="model-list" role="listbox"></div>
+</dialog>
+
+<dialog id="share-dialog" aria-labelledby="share-title">
+  <div class="dialog-head"><h2 id="share-title">Chia sẻ phiên</h2><button class="icon-button" type="button" data-close aria-label="Đóng"><span data-icon="close"></span></button></div>
+  <div id="share-body"></div>
+</dialog>
+<input id="import-input" type="file" accept="application/json,.json" hidden>
+
+<dialog id="palette" class="palette" aria-label="Tìm kiếm">
+  <label class="search-box"><span data-icon="magnifying-glass"></span><input id="palette-input" autocomplete="off" aria-label="Tìm kiếm"></label>
+  <div id="palette-list" role="listbox"></div>
+</dialog>
+
+<script type="module" src="/app.mjs"></script>
+</body>
+</html>
