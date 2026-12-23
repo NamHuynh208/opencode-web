@@ -918,7 +918,7 @@ async function mcpCallback(req, res) {
 <h1>${text(title)}</h1><p>${text(detail)}</p><script>new BroadcastChannel('mcp').postMessage('signed-in');${ok ? 'setTimeout(close, 1200)' : ''}</script></html>`);
 }
 
-const server = http.createServer(async (req, res) => {
+async function handle(req, res) {
   const shared = req.method === 'GET' && req.url.match(/^\/share\/([\w.-]+)$/);
   if (shared) return serveShare(req, res, shared[1]);
   if (req.method === 'GET' && req.url.startsWith('/oauth/callback?')) return mcpCallback(req, res);
@@ -958,7 +958,15 @@ const server = http.createServer(async (req, res) => {
   if (req.url.startsWith('/api/sessions')) return sessionStore(req, res);
   if (req.url.startsWith('/api/share')) return shareSettings(req, res);
   send(res, 404, { error: 'not found' });
-});
+}
+
+// One bad request must not take the server down for everyone.
+const server = http.createServer((req, res) => handle(req, res).catch((e) => {
+  const malformed = e instanceof URIError || e.code === 'ERR_INVALID_URL';
+  if (!malformed) console.error(e);
+  if (res.headersSent) return res.destroy();
+  send(res, malformed ? 400 : 500, { error: malformed ? 'Bad request' : 'Server error' });
+}));
 
 if (require.main === module) server.listen(PORT, '127.0.0.1', () => console.log('Listening on 127.0.0.1:' + PORT));
 module.exports = { server, providers };

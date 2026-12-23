@@ -524,6 +524,7 @@ test('server: auth, models, harness per model, compaction, static files', async 
   const app = require('./server').server.listen(0);
   try {
   const base = 'http://127.0.0.1:' + app.address().port;
+  assert.equal((await fetch(base + '/%')).status, 400); // and the server is still there for what follows
   const login = async (body) => { const r = await fetch(base + '/api/login', { method: 'POST', headers: { Origin: 'https://evil.dev' }, body: JSON.stringify(body) }); return { status: r.status, ...await r.json() }; };
   const signIn = async (email) => {
     const n = mails.length;

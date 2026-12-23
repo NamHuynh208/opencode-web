@@ -2,6 +2,8 @@
 
 [opencode](https://github.com/sst/opencode) rebuilt to run in a browser tab. Open the page, pick a folder on the computer you are sitting at, and the AI reads, edits and creates files in that folder. Nothing has to be installed on that computer.
 
+![OpenCode Web start screen](docs/screenshot.webp)
+
 The server holds the API key and relays the model calls. Files are read and written by the browser itself (File System Access API), so the AI can only reach the folder you picked.
 
 This is an unofficial project. It is not made or endorsed by the opencode team.
@@ -31,7 +33,7 @@ The interface is in Vietnamese and English. It starts in Vietnamese; switch in S
 
 ## Run it locally
 
-Needs Node 18 or later. Python 3 is optional, for the bundled `ui-ux-pro-max` skill.
+Needs Node 20.19 or later. Python 3 is optional, for the bundled `ui-ux-pro-max` skill.
 
 ```bash
 npm install
@@ -107,3 +109,6 @@ There is no build step.
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): bundled design skill. MIT, see [`lib/ui-ux-pro-max/LICENSE`](lib/ui-ux-pro-max/LICENSE).
 - `@pierre/highlights` (Apache-2.0), marked, DOMPurify, jsdiff, KaTeX, mermaid and pdf.js, in `public/vendor/`.
 - Inter and OpenMono fonts (SIL Open Font License).
+- File type icons from Material Icon Theme (MIT) and connector logos from Simple Icons (CC0). Each logo belongs to its owner.
+
+Licence texts that are not next to the files are in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

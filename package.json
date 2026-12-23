@@ -2,13 +2,13 @@
   "name": "opencode-web",
   "private": true,
   "engines": {
-    "node": ">=18"
+    "node": ">=20.19"
   },
   "scripts": {
     "start": "node server.js",
     "test": "node --test test.js"
   },
   "dependencies": {
-    "htmlparser2": "^8.0.2"
+    "htmlparser2": "^12.0.0"
   }
 }
