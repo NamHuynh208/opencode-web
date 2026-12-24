@@ -2,6 +2,8 @@
 
 [opencode](https://github.com/sst/opencode) rebuilt to run in a browser tab. Open the page, pick a folder on the computer you are sitting at, and the AI reads, edits and creates files in that folder. Nothing has to be installed on that computer.
 
+**Live demo:** https://opencode.namprojects.site/demo (sample folders and scripted answers, no account or API key needed).
+
 ![OpenCode Web start screen](docs/screenshot.webp)
 
 The server holds the API key and relays the model calls. Files are read and written by the browser itself (File System Access API), so the AI can only reach the folder you picked.

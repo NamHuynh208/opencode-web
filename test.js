@@ -525,6 +525,16 @@ test('server: auth, models, harness per model, compaction, static files', async 
   try {
   const base = 'http://127.0.0.1:' + app.address().port;
   assert.equal((await fetch(base + '/%')).status, 400); // and the server is still there for what follows
+  // The demo is open to anyone, cut off from this server, and opens nothing else.
+  const demo = await fetch(base + '/demo');
+  const [page, policy] = [await demo.text(), demo.headers.get('content-security-policy')];
+  assert.equal(demo.status, 200);
+  assert.match(policy, /connect-src 'none'/);
+  assert.equal(policy.match(/'sha256-/g).length, page.match(/<script>/g).length, 'every inline script is allowed by its hash');
+  assert.ok(page.indexOf('/demo-kit.js') < page.indexOf('/demo.js') && page.indexOf('/demo.js') < page.indexOf('<script>'), 'before any script of the app');
+  assert.doesNotMatch(await (await fetch(base + '/')).text(), /demo/);
+  for (const path of ['/demoX', '/demo/x', '/demo%2f..%2fapi%2fmodels']) assert.equal((await fetch(base + path)).status, 404, path);
+  assert.equal((await fetch(base + '/demo/../api/models')).status, 401);
   const login = async (body) => { const r = await fetch(base + '/api/login', { method: 'POST', headers: { Origin: 'https://evil.dev' }, body: JSON.stringify(body) }); return { status: r.status, ...await r.json() }; };
   const signIn = async (email) => {
     const n = mails.length;

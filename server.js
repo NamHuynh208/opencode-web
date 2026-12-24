@@ -558,6 +558,20 @@ function serveStatic(req, res) {
   fs.createReadStream(file).pipe(res);
 }
 
+// /demo: the same page for anyone, on sample data answered by scripts in it (public/demo.js). The policy keeps the page from
+// calling this server or any other, so nothing here rests on those scripts.
+function serveDemo(res) {
+  const html = fs.readFileSync(path.join(PUBLIC, 'index.html'), 'utf8').replace(/\r\n/g, '\n') // as the browser hashes it
+    .replace('<script>', '<script src="/demo-kit.js"></script>\n<script src="/demo.js"></script>\n<script>');
+  const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(([, code]) => `'sha256-${crypto.createHash('sha256').update(code).digest('base64')}'`);
+  res.writeHead(200, {
+    'Content-Type': TYPES['.html'],
+    'Cache-Control': 'private, no-cache',
+    'Content-Security-Policy': `default-src 'self'; connect-src 'none'; script-src 'self' 'wasm-unsafe-eval' ${inline.join(' ')}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; frame-src 'none'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'`,
+  });
+  res.end(html);
+}
+
 // When a model's allowance is used up, the request goes to this one instead. Every request tries the chosen model
 // first, so it is back in use as soon as it answers again.
 const FALLBACK = { model: 'gpt-6-luna', effort: 'max' };
@@ -922,6 +936,7 @@ async function handle(req, res) {
   const shared = req.method === 'GET' && req.url.match(/^\/share\/([\w.-]+)$/);
   if (shared) return serveShare(req, res, shared[1]);
   if (req.method === 'GET' && req.url.startsWith('/oauth/callback?')) return mcpCallback(req, res);
+  if (req.method === 'GET' && /^\/demo\/?(\?|$)/.test(req.url)) return serveDemo(res);
   if (req.method === 'GET' && !req.url.startsWith('/api/')) return serveStatic(req, res);
   if (req.method === 'POST' && req.url === '/api/login') return login(req, res);
   req.user = (await accounts).user(tokenOf(req));
