@@ -1027,3 +1027,19 @@ test('an always-on skill stays so when the page saves it', async () => {
   skills.save({ id: 'lazy', description: 'd', body: 'b', enabled: false }, true);
   assert.deepEqual(skills.list().map((s) => [s.always, s.enabled]), [[true, false]]);
 });
+
+test('mcp sign-in: a call refused with an old token gets the renewed one, without a second refresh', async () => {
+  const { McpAuth } = await import('./lib/mcp-oauth.mjs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mcp-auth-'));
+  const auth = new McpAuth(path.join(dir, 'auth.json'));
+  const server = { name: 's', url: 'https://mcp.example/mcp' };
+  let refreshes = 0;
+  auth.refresh = async () => { refreshes++; return 'a3'; };
+  auth.save('s', { url: server.url, access_token: 'a2', refresh_token: 'r2' });
+  assert.equal(await auth.token(server, 'a1'), 'a2');
+  assert.equal(refreshes, 0);
+  assert.equal(await auth.token(server, 'a2'), 'a3');
+  assert.equal(await auth.token(server), 'a2');
+  assert.equal(refreshes, 1);
+  fs.rmSync(dir, { recursive: true });
+});
