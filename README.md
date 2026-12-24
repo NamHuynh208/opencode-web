@@ -1,5 +1,7 @@
 # OpenCode Web
 
+[![CI](https://github.com/NamHuynh208/opencode-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/NamHuynh208/opencode-web/actions/workflows/ci.yml)
+
 [opencode](https://github.com/sst/opencode) rebuilt to run in a browser tab. Open the page, pick a folder on the computer you are sitting at, and the AI reads, edits and creates files in that folder. Nothing has to be installed on that computer.
 
 **Live demo:** https://opencode.namprojects.site/demo (sample folders and scripted answers, no account or API key needed).
